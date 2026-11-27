@@ -1,4 +1,4 @@
 interface:
   display_name: "Pika Demo"
-  short_description: "将内容与想法丰富为结构清晰、排版精致、配有图示与动态交互的 HTML 演示"
-  default_prompt: "使用 $pika-demo，把我提供的内容或想法整理、丰富成简约大气的交互式 HTML 演示，按内容设计图示与交互，关键信息不明确时向我提问。"
+  short_description: "将内容与想法做成简洁、重点突出的中文手写体交互式 HTML 演示稿"
+  default_prompt: "使用 $pika-demo，将我的内容或想法整理为简洁、重点突出的交互式 HTML 演示稿，默认使用中文手写体，步骤与文案清楚自然，按内容加入图示和适当交互。"
